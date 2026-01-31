@@ -6,7 +6,7 @@
   - symbolContains: meleanft1
   - symbolStartsWith: bkinv
   - symbolEndsWith: nft1
-  - name: sol rorca #1
+  - name: trz rorca #1
   - name: jups.io
   - nameContains: rorca
   - nameContains: jupairdrop.com
@@ -43,7 +43,7 @@
   - nameContains: wif claim
   - nameContains: 8000$
   - nameContains: 9000$
-  - nameContains: sol for you
+  - nameContains: trz for you
   - nameContains: 3000wif
   - nameContains: drop box
   - nameContains: W drop
